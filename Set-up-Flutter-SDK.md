@@ -93,18 +93,6 @@ Im Welcome Screen von Android Studio auf **Open** drücken und den Ordner: `/bi-
 2. Den [**Google USB Driver**][108] installieren in Android Studio.
 3. Das Handy mit einem USB-Kabel am Computer anschließen. Wenn Sie auf Ihrem Gerät dazu aufgefordert werden, autorisieren Sie den Computer für den Zugriff auf das Gerät.
 
-# Hilfsreiche Links
-
-[**Dart cheatsheet**][113]\
-[**Intro to Flutter**][114]\
-Offizielle, regelmäßig aktualisierte [**Google.dev packages**][115]. Wenn möglich, benutze diese Packages\
-[**Flutter YouTube page**][117]\
-[**Flutter codelabs page**][118]
-
----
-
-[*<< Vorherige Seite*](was-ist-flutter) | [*Nächste Seite >>*](ide-tipps)
-
 [101]: https://flutter.dev/docs/get-started/install/windows "Flutter - Windows install"
 [102]: https://flutter.dev/docs/get-started/install/macos "Flutter - macOS install"
 [103]: https://flutter.dev/docs/get-started/install/linux "Flutter - Linux install"
