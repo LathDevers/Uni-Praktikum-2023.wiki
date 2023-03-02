@@ -94,6 +94,10 @@ Sollte eine Änderung thematisch nicht zu eurem aktuellen Issue passen, dann
 erzeugt ein neues Issue/einen neuen Branch. Das macht die Rückverfolgung
 der Änderungen einfacher.
 
+| git | Github | GitLab |
+| :-: | :-: | :-: |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/640px-Git-logo.svg.png" width="100"/> | &nbsp;&nbsp;&nbsp;<img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="80"/>&nbsp;&nbsp;&nbsp; | <img src="https://about.gitlab.com/images/press/logo/png/gitlab-logo-500.png" width="100"/> |
+
 ## Gitlab
 
 Wir verwenden Git im Zusammenhang mit einem Git Server. Der Server ist in
