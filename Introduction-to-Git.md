@@ -221,7 +221,7 @@ zu eurem Merge-Request. Dort drückt ihr auf den Knopf "Resolve VIP Status", und
 folgt dann den Anweisungen in Gitlab.
 
 <img
-src="src/20220802_165310.jpg"
+src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/20220802_165310.jpg"
 min-width="100"
-width="100%"
+width="50%"
 />
