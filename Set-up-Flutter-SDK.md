@@ -17,14 +17,25 @@ In dieser Anleitung wird die Installation **auf Windows** beschrieben.
 
 Clone die aktuelleste stabile release Version der Flutter SDK in einen gewünschten Installationsordner (z. B. `C:\Users\<your-user-name>\Documents`):
 
+```bash
+git clone https://github.com/flutter/flutter.git -b stable
+```
+
 > ☢️ **WARNUNG** ☢️ Installiere Flutter nicht in einem Ordner wie `C:\Program Files\`, der erhöhte Rechte erfordert.
 
 ## 2) Den Pfad aktualisieren
 
-- Tippe in die Start Suchleiste von Windows `env` ein und wähle **Edit environment variables for your account**.
-- Überprüfe unter **User variables**, ob ein Entrag namens **Path** existiert.
+In Systemsteuerung > Benutzerkonten > Benutzerkonten tippe auf Eigene Umgebungsvariablen ändern.
+
+![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qkpu.png)
+
+Überprüfe unter **Benutzervariablen**, ob ein Entrag namens **Path** existiert.
   - Wenn der Eintrag existiert: füge den vollen Pfad zu `flutter\bin` mit dem `;` Trennzeichen nach existierenden Werten hinzu.
   - Wenn der Eintrag nicht existiert: erstelle eine neue Variable namens `Path` mit dem vollen Pfad zu `flutter\bin`.
+
+![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qmuh.png)
+
+![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qmmv.png)
 
 > ❗️ Alle vorhandenen Konsolenfenster müssen geschlossen und wieder geöffnet werden, damit diese Änderungen wirksam werden.
 
@@ -40,7 +51,7 @@ Installiere [**Android Studio**][105] ⬇️.
 
 > Anstatt Android Studio kann auch VS Code verwendet werden. Siehe [**Anleitung**][106].
 
-**Nach der Installation:** Im **Welcome Fenster** wähle _Configure_ auf der linken Seite, dann _Plugins_ und lade das **Flutter** und das **Dart** Plugin herunter.
+**Nach der Installation:** Im **Welcome Fenster** wähle _Plugins_ auf der linken Seite und lade das **Flutter** und das **Dart** Plugin herunter.
 
 ## Android Studio Personalisierung
 
@@ -58,7 +69,6 @@ Languages & Frameworks
 ┗ Flutter
   ┗ Editor : // setze einen Haken bei *Format code on save* und *Organize imports on save*
 ```
-
 
 ## `flutter doctor` ausführen
 
