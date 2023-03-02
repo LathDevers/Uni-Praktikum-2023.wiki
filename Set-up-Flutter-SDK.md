@@ -30,7 +30,11 @@ Clone die aktuelleste stabile release Version der Flutter SDK in einen gewünsch
 
 # Android Studio installieren
 
-![](src/android-studio.png)
+<img
+src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/android-studio.png"
+alt="Android Studio Chipmunk"
+width="60%"
+/>
 
 Installiere [**Android Studio**][105] ⬇️.
 
