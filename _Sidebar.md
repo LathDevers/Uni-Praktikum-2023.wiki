@@ -1,9 +1,9 @@
-[**Content**](home)
+### [**Content**](home)
 
 ---
 
-[**Git**](introduction-to-git)
+### [**Git**](introduction-to-git)
 
-[**Setup Flutter**](set-up-flutter-sdk)
+### [**Setup Flutter**](set-up-flutter-sdk)
 
-[**Intro to Flutter**](my-first-flutter-app)
+### [**Intro to Flutter**](my-first-flutter-app)
