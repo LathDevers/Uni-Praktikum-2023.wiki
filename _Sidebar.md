@@ -31,3 +31,8 @@
 - Neues Package hinzufügen
 
 ### [**Backend**](backend)
+
+- Datentypen, Datenstrukturen
+- Klassen
+- Commenting
+- Sound null-safety
