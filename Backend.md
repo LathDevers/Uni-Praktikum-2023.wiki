@@ -151,34 +151,6 @@ if (aNonNullableInt != null)
 
 For more information about *sound null safety in Flutter* you can either read the [**Dart pages**][215] or the [**Flutter pages**][216] about this topic.
 
-# Notizen
-
-### No shrinking and no minifying
-#46 \
-[**GitHub issue**][210]
-```dart
-buildTypes {
-    release {
-        signingConfig signingConfigs.debug
-        shrinkResources false
-        minifyEnabled false
-    }
-}
-```
-
-Weitere Infos über [**R8**][211] und [**Shrinking**][212].
-
-### Neues Icon
-
-[**flutter_launcher_icons**][317]\
-[**flutter_native_splash**][318]
-
-```
-flutter pub get
-flutter pub run flutter_launcher_icons:main
-flutter pub run flutter_native_splash:create
-```
-
 ---
 
 [*<< Vorherige Seite*](miscellaneous) | [🏠](home)
