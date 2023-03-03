@@ -17,3 +17,7 @@ Hot reload, Hot restart
 Offizielle, regelmäßig aktualisierte [**Google.dev packages**](https://pub.dev/publishers/google.dev/packages "Packages of publisher google.dev"). Wenn möglich, benutze diese Packages\
 [**Flutter YouTube page**](https://www.youtube.com/c/flutterdev "Flutter YouTube page")\
 [**Flutter codelabs page**](https://flutter.dev/docs/codelabs "Flutter codelabs page")
+
+---
+
+[*<< Vorherige Seite*](set-up-flutter-sdk)
