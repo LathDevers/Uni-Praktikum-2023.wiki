@@ -1,4 +1,4 @@
-### [**Content**](home)
+### [**Inhalt**](home)
 
 ---
 
@@ -23,7 +23,7 @@
 - DartPad Tutorial: *create simple Widgets*
 - Neues Modul entwerfen
 
-### [**Miscellaneous**](miscellaneous)
+### [**Weiteres**](miscellaneous)
 
 - Aufbau des Projektes
 - Gallerie Bild
