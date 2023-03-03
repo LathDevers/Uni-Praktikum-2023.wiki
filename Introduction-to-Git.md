@@ -232,3 +232,7 @@ folgt dann den Anweisungen in Gitlab.
 <img
 src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
 />
+
+---
+
+[*Home*](home) | [*Nächste Seite >>*](flutter)
