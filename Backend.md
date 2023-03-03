@@ -4,7 +4,7 @@ In Flutter sind Backend und Frontend sehr eng ineinander integriert. Hier werden
 
 Ein Guide zu [**lists, maps, sets und stacks**][218]
 
-# Classen und mehr
+# Klassen und mehr
 
 Meistens wird  eine Klasse in Flutter als eine Erweiterung (`extends`) der Klasse `StatelessWidget` oder `StatefulWidget` definiert und die verschiedenen Backendfunktionen schreibt man direkt in einem der Properties des Widgets (`onPressed`, `onTap` usw.). Natürlich kann man allerdings ohnehin Klassen definieren, die verschiedene Funktionen beinhalten und die dann in anderen Klassen instanziert werden können.
 
