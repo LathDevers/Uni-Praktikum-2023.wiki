@@ -42,7 +42,7 @@ nachzuverfolgen, wer welche Änderungen eingebracht hat. Öffnet dazu die Git Ko
 
 ```bash
 git config --global user.name "Euer Name"
-git config --global user.email "eure.name@fh-bielefeld.de"
+git config --global user.email "euer.name@uni-bielefeld.de"
 ```
 
 ## Das Repository klonen unter Windows
