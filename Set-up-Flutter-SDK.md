@@ -27,15 +27,15 @@ git clone https://github.com/flutter/flutter.git -b stable
 
 In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eigene Umgebungsvariablen ändern**.
 
-![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qkpu.png)
+![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qkpu.png)
 
 Überprüfe unter **Benutzervariablen**, ob ein Entrag namens **Path** existiert.
   - Wenn der Eintrag existiert: füge den vollen Pfad zu `flutter\bin` mit dem `;` Trennzeichen nach existierenden Werten hinzu.
   - Wenn der Eintrag nicht existiert: erstelle eine neue Variable namens `Path` mit dem vollen Pfad zu `flutter\bin`.
 
-![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qmuh.png)
+![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qmuh.png)
 
-![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qmmv.png)
+![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qmmv.png)
 
 > ❗️ Alle vorhandenen Konsolenfenster müssen geschlossen und wieder geöffnet werden, damit diese Änderungen wirksam werden.
 >
@@ -44,7 +44,7 @@ In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eig
 # Android Studio installieren
 
 <img
-src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/android-studio.png"
+src="https://github.com/LathDevers/flutter-training/raw/master/src/android-studio.png"
 alt="Android Studio Chipmunk"
 width="60%"
 />
@@ -55,7 +55,7 @@ Installiere [**Android Studio**][105] ⬇️.
 
 **Nach der Installation:** Im **Welcome Fenster** wähle _Plugins_ auf der linken Seite und lade das **Flutter** und das **Dart** Plugin herunter.
 
-![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot%202023-03-02%20at%2019.01.13.png)
+![](https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot%202023-03-02%20at%2019.01.13.png)
 
 ## `flutter doctor` ausführen
 
