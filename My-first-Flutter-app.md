@@ -38,7 +38,7 @@ Letzendlich ist es zu erwähnen, dass hinter Flutter eine immens große [**Commu
 
 <a href="https://docs.flutter.dev/dash">
   <img
-    src="https://gitlab.ub.uni-bielefeld.de/bi-vital/bi-vital-flutter-app/-/raw/main/docs/media/Dashatars.png"
+    src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Dashatars.png"
     alt="Flutter's Mascot: Dash"
   />
 </a>
