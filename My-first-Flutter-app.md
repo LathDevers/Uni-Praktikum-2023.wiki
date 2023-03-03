@@ -67,8 +67,6 @@ Letzendlich ist es zu erwähnen, dass hinter Flutter eine immens große [**Commu
 # Basic tutorial
 
 [<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" width="20" /> **DartPad**](https://www.dartpad.dev)
-- StatelessWidget
-- StatefulWidget
 
 ```dart
 import 'package:flutter/material.dart';
@@ -82,6 +80,55 @@ class MyApp extends StatelessWidget {
       theme: ThemeData.dark(),
       debugShowCheckedModeBanner: false,
       home: MyWidget(),
+    );
+  }
+}
+```
+
+### StatelessWidget
+
+```dart
+class MyWidget extends StatelessWidget {
+  const MyWidget({required this.title});
+
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: title),
+      body: Container(
+        width: 100,
+        height: 100,
+        color: Colors.green,
+      ),
+    );
+  }
+}
+```
+
+### StatefulWidget
+
+```dart
+class MyWidget extends StatefulWidget {
+  const MyWidget({required this.title});
+
+  final String title;
+
+  @override
+  MyWidgetState createState() => MyWidgetState();
+}
+
+class MyWidgetState extends State<MyWidget> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text(widget.title)),
+      body: Container(
+        width: 100,
+        height: 100,
+        color: Colors.green,
+      ),
     );
   }
 }
