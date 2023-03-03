@@ -17,10 +17,10 @@ Flutter kann Cross-Platform funktionieren, weil es ein leeres Canvas vom jeweili
 
 Die App kann in der Entwicklungsphase schnell mit [**Stateful Hot Reload**][003] aktualisiert werden, so dass der aktuelle App Zustand und die User Daten bewahrt werden. Wenn die Änderungen den Widget-tree oder den Appzustand zu sehr beeinflussen, kann man statt Hot Reload das **Hot Restart** benutzen, das zwar ein bisschen länger dauert, weil es die Änderungen einlädt, die App neustartet und den Zustand resettet, es ist doch schneller, als ein kompletter Neustart. 
 
-Flutter [**2.0.0**][004] wurde in *März 2021* veröffentlicht und hat u. A. die folgenden Updates gebracht:
- - [**null safety**][005],
+[**Flutter 2.0.0**][004] wurde in *März 2021* veröffentlicht und hat u. a. die folgenden Updates gebracht:
+ - [**sound null safety**][005],
  - Appkompatibilität mit Web, Windows, macOS und Linux,
- - [**Support für Foldable Geräte**][006].
+ - [**Unterstützung für Foldable Geräte**][006].
 
 #### Ein paar weitere hilfsreiche Links:
 - für die ersten Schritte im Flutter: [**Intro to Flutter**][108]
