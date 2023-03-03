@@ -39,6 +39,8 @@ In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eig
 
 > ❗️ Alle vorhandenen Konsolenfenster müssen geschlossen und wieder geöffnet werden, damit diese Änderungen wirksam werden.
 
+Am besten startet ihr an diesem Punkt einmal euren PC neu.
+
 # Android Studio installieren
 
 <img
@@ -53,22 +55,7 @@ Installiere [**Android Studio**][105] ⬇️.
 
 **Nach der Installation:** Im **Welcome Fenster** wähle _Plugins_ auf der linken Seite und lade das **Flutter** und das **Dart** Plugin herunter.
 
-## Android Studio Personalisierung
-
-In den **Einstellungen**:
-```dart
-Editor
-┣ General
-┃ ┗ Code Folding
-┃   ┗ General : // setze einen Haken bei *Documentation comments* und *Method bodies*
-┣ Font : // *Enable font ligatures*
-┣ Code Style
-┃ ┗ Dart
-┃   ┗ Line length: 200
-Languages & Frameworks
-┗ Flutter
-  ┗ Editor : // setze einen Haken bei *Format code on save* und *Organize imports on save*
-```
+![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot%202023-03-02%20at%2019.01.13.png)
 
 ## `flutter doctor` ausführen
 
@@ -96,7 +83,24 @@ Im Welcome Screen von Android Studio auf **Open** drücken und den Ordner: `/bi-
 > > und setze den Pfad zum Flutter SDK Repo aus Schritt 2 (z. B., `C:\Users\<your-user-name>\Documents\flutter`).
 > >
 
-## 8) Android Gerät vorbereiten (nur für Debug Modus nötig)
+## Android Studio Personalisierung
+
+In den **Einstellungen**:
+```dart
+Editor
+┣ General
+┃ ┗ Code Folding
+┃   ┗ General : // setze einen Haken bei *Documentation comments* und *Method bodies*
+┣ Font : // *Enable font ligatures*
+┣ Code Style
+┃ ┗ Dart
+┃   ┗ Line length: 200
+Languages & Frameworks
+┗ Flutter
+  ┗ Editor : // setze einen Haken bei *Format code on save* und *Organize imports on save*
+```
+
+## Android Gerät vorbereiten (nur für Debug Modus nötig)
 
 1. **Entwickleroptionen** und **USB debugging** auf dem Gerät aktivieren.
    - Wenn das **Entwickleroptionen** Menü in den OS Einstellungen nicht zu finden ist, muss es vorher aktiviert werden. Dazu die Buildnummer (unter Telefoninfo, evtl Softwareinformationen) 7 Mal antippen. Siehe [**Dokumentation**][107].
