@@ -10,10 +10,10 @@ Vorteile sind u. a.:
 
 Und noch viele mehr.
 
-> 📖 Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose
-> E-book [**"Pro Git" von "Scott Chacon"**](https://git-scm.com/book/en/v2)!
+> <img align="left" src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-pzrj.jpeg" width="10%"/> Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose E-book [**Pro Git**](https://git-scm.com/book/en/v2) von Scott Chacon!
+> <br clear="left"/>
 >
-> Es gibt darüber hinaus viele "Cheat Sheets", zum Beispiel [**dieses hier**](https://education.github.com/git-cheat-sheet-education.pdf).
+> Es gibt darüber hinaus auch viele [**Cheat Sheets**](https://education.github.com/git-cheat-sheet-education.pdf).
 
 <img
 src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/20220802_165310.jpg"
