@@ -25,7 +25,7 @@ git clone https://github.com/flutter/flutter.git -b stable
 
 ## 2) Den Pfad aktualisieren
 
-In Systemsteuerung > Benutzerkonten > Benutzerkonten tippe auf Eigene Umgebungsvariablen ändern.
+In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eigene Umgebungsvariablen ändern**.
 
 ![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qkpu.png)
 
