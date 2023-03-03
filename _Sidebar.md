@@ -19,6 +19,10 @@
 
 ### [**Intro to Flutter**](my-first-flutter-app)
 
+- Was ist **Flutter** und **Dart**?
+- DartPad Tutorial: *create simple Widgets*
+- Neues Modul entwerfen
+
 ### [**Miscellaneous**](miscellaneous)
 
 ### [**Backend**](backend)
