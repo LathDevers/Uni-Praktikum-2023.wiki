@@ -18,3 +18,7 @@
 - USB-debugging vorbereiten
 
 ### [**Intro to Flutter**](my-first-flutter-app)
+
+### [**Miscellaneous**](miscellaneous)
+
+### [**Backend**](backend)
