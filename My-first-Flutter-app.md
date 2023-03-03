@@ -70,11 +70,21 @@ Letzendlich ist es zu erwähnen, dass hinter Flutter eine immens große [**Commu
 - StatelessWidget
 - StatefulWidget
 
-TempModule benutzen und Ordnerstruktur herstellen.
+## Entwurf eines neuen Moduls
 
-Flutter --> Flutter intro
+Um ein neues Modul zu schaffen, ist einfach der `template` Ordner unter `lib\modules\` zu kopieren und umbenennen. Die Dateien und deren Imports sind auch anzupassen. Es ist noch wichtig, die "äußerste" Klasse: `TempMyModulePage` umzubenennen.
 
-Hot reload, Hot restart
+> :key: Jetzt, dass das neue Modul existiert und funktionsfähig ist, ist es nur noch in der Galerie zu definieren.
+
+Dafür ist das letzte Element in der Liste in der `lib\src\moduleslist\src\moduleslist.dart` Datei in der `Data` Klasse zu kopieren, zum Ende hinzufügen  und die Properties anzupassen:
+ - *image*: ein hübsches Bild, möglichst mit hoher Auflösung und möglichst im Format 3:2. Dieses Bild wird als Hintergrund auf der Karte in der Galerie verwendet. Diese Datei solltet ihr in `assets\modules` hochladen und in der `pubspec.yaml` zu den Assets hinzufügen.
+ - *name*: die Benennung des Projekts
+ - *description*: eine kurze Beschreibung. Der Name und die Beschreibung werden auf der Galeriekarte angezeigt.
+ - *myClass*: Hier ist der neue Klassenname anzugeben. So weiß die App, welche Klasse zu öffnen, wenn diese Karte gedrückt wird.
+
+## Flutter --> Flutter intro
+
+## Hot reload, Hot restart
 
 # Hilfsreiche Links
 
