@@ -65,3 +65,7 @@ Ein vollständiges Beispiel ist im [**css_colors example**](https://docs.flutter
 - Metriken wie `Likes` und `Popularity` sind ebenfalls hilfreich
 
 ![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot%202022-09-06%20at%2009.18.21.png)
+
+---
+
+[*<< Vorherige Seite*](my-first-flutter-app) | [*Nächste Seite >>*](backend)
