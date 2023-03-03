@@ -10,13 +10,13 @@ Vorteile sind u. a.:
 
 Und noch viele mehr.
 
-> <img align="left" src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-pzrj.jpeg" width="10%"/> Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose E-book [**Pro Git**](https://git-scm.com/book/en/v2) von Scott Chacon!
+> <img align="left" src="https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-pzrj.jpeg" width="10%"/> Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose E-book [**Pro Git**](https://git-scm.com/book/en/v2) von Scott Chacon!
 > <br clear="left"/>
 >
 > Es gibt darüber hinaus auch viele [**Cheat Sheets**](https://education.github.com/git-cheat-sheet-education.pdf).
 
 <img
-src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/20220802_165310.jpg"
+src="https://github.com/LathDevers/flutter-training/raw/master/src/20220802_165310.jpg"
 min-width="100"
 width="50%"
 />
@@ -217,7 +217,7 @@ zu eurem Merge-Request. Dort drückt ihr auf den Knopf "Resolve VIP Status", und
 folgt dann den Anweisungen in Gitlab.
 
 <img
-src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
+src="https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
 />
 
 ---
