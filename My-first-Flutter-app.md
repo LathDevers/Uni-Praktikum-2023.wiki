@@ -70,6 +70,23 @@ Letzendlich ist es zu erwähnen, dass hinter Flutter eine immens große [**Commu
 - StatelessWidget
 - StatefulWidget
 
+```dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(MyApp());
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      theme: ThemeData.dark(),
+      debugShowCheckedModeBanner: false,
+      home: MyWidget(),
+    );
+  }
+}
+```
+
 ## Entwurf eines neuen Moduls
 
 Um ein neues Modul zu schaffen, ist einfach der `template` Ordner unter `lib\modules\` zu kopieren und umbenennen. Die Dateien und deren Imports sind auch anzupassen. Es ist noch wichtig, die "äußerste" Klasse: `TempMyModulePage` umzubenennen.
