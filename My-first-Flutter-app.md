@@ -25,9 +25,9 @@ Die App kann in der Entwicklungsphase schnell mit [**Stateful Hot Reload**][003]
 #### Ein paar weitere hilfsreiche Links:
 - für die ersten Schritte im Flutter: [**Intro to Flutter**][108]
 - [**Using packages**][109]; Packages durchstöbern geht auf [**pub.dev**](pub.dev) oder auch [**hier**](https://fluttergems.dev/ "Flutter Gems - A Curated List of Dart & Flutter packages").
-- Eine ausführliche Beschreibung für das Thema Flutter findest du auf der GitHub Seite von Tomic Riedel, [**hier**][015].
+- Eine ausführliche Beschreibung für Flutter findest du auf der GitHub Seite von Tomic Riedel, [**hier**][015].
 - [**Flutter Cookbook**](https://docs.flutter.dev/cookbook)
-- Schauen Sie sich auch Andrea Bizzottos [**"Flutter tips & tricks" GitHub Repo**][017] an.
+- Schaue dich auch Andrea Bizzottos [**"Flutter tips & tricks" GitHub Repo**][017] an.
 - [**Kindacode**](www.kindacode.com)
 
 Hier ist eine [**Liste**][018] von Unternehmen, die Flutter verwenden.
