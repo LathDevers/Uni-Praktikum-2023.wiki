@@ -1,6 +1,6 @@
 # Basic tutorial
 
-[**DartPad**](dartpad.dev)
+[<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" width="20" /> **DartPad**](dartpad.dev)
 
 Flutter --> Flutter intro
 
