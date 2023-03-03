@@ -15,6 +15,12 @@ Und noch viele mehr.
 >
 > Es gibt darüber hinaus viele "Cheat Sheets", zum Beispiel [**dieses hier**](https://education.github.com/git-cheat-sheet-education.pdf).
 
+<img
+src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/20220802_165310.jpg"
+min-width="100"
+width="50%"
+/>
+
 ## Installation
 
 Für Informationen zur Installation sollte die [**git Webseite**](https://git-scm.com/) zu Rate gezogen
@@ -218,14 +224,11 @@ git push origin
 Beachtet, dass nur Änderungen, die ihr als "commits" in die Projekthistorie
 aufgenommen habt, auf dem Server landen.
 
-
 Wenn ihr der Meinung seid, dass ihr ein Issue vollständig bearbeitet habt und
 das Problem behoben wurde, öffnet ihr die Gitlab Weboberfläche und navigiert
 zu eurem Merge-Request. Dort drückt ihr auf den Knopf "Resolve VIP Status", und
 folgt dann den Anweisungen in Gitlab.
 
 <img
-src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/20220802_165310.jpg"
-min-width="100"
-width="50%"
+src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
 />
