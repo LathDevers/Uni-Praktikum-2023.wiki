@@ -96,4 +96,4 @@ Offizielle, regelmäßig aktualisierte [**Google.dev packages**](https://pub.dev
 
 ---
 
-[*<< Vorherige Seite*](set-up-flutter-sdk)
+[*<< Vorherige Seite*](set-up-flutter-sdk) | [*Nächste Seite >>*](miscellaneous)
