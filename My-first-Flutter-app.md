@@ -4,6 +4,8 @@
 
 Flutter --> Flutter intro
 
+Hot reload, Hot restart
+
 # Hilfsreiche Links
 
 [**Dart cheatsheet**](https://dart.dev/codelabs/dart-cheatsheet "Dart cheatsheet")\
