@@ -38,8 +38,8 @@ In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eig
 ![](https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/SCR-20230302-qmmv.png)
 
 > ❗️ Alle vorhandenen Konsolenfenster müssen geschlossen und wieder geöffnet werden, damit diese Änderungen wirksam werden.
-
-Am besten startet ihr an diesem Punkt einmal euren PC neu.
+>
+> Am besten startet ihr an diesem Punkt einmal euren PC neu.
 
 # Android Studio installieren
 
