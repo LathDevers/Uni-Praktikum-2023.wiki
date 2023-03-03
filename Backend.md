@@ -149,7 +149,7 @@ var someOtherVariable = aNonNullableInt!;
 if (aNonNullableInt != null)
 ```
 
-For more information about *sound null safety in Flutter* you can either read the [**Dart pages**][215] or the [**Flutter pages**][216] about this topic.
+For more information about *sound null safety in Flutter* you can either read the [**Dart pages**][215] or the [**Flutter pages**][216].
 
 ---
 
