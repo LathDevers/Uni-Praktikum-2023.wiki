@@ -181,7 +181,7 @@ flutter pub run flutter_native_splash:create
 
 ---
 
-[*<< Vorherige Seite*](aufbau-des-projektes) | [*Nächste Seite >>*](design)
+[*<< Vorherige Seite*](miscellaneous) | [🏠](home)
 
 [203]: https://medium.com/flutter-community/dart-what-are-mixins-3a72344011f3 "Dart: What are mixins? It's a kind of magic"
 [204]: https://medium.com/flutterdevs/mixins-in-dart-how-to-use-it-90d078e722d3 "Mixins in Dart: How to use it"
