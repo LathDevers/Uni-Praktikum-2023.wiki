@@ -96,11 +96,13 @@ class MyWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: title),
-      body: Container(
-        width: 100,
-        height: 100,
-        color: Colors.green,
+      appBar: AppBar(title: Text(title)),
+      body: Center(
+        child: Container(
+          width: 100,
+          height: 100,
+          color: Colors.green,
+        ),
       ),
     );
   }
@@ -120,14 +122,25 @@ class MyWidget extends StatefulWidget {
 }
 
 class MyWidgetState extends State<MyWidget> {
+  int counter = 0;
+
   @override
   Widget build(BuildContext context) {
+    print(counter);
     return Scaffold(
       appBar: AppBar(title: Text(widget.title)),
-      body: Container(
-        width: 100,
-        height: 100,
-        color: Colors.green,
+      body: Column(
+        children: [
+          TextButton(
+            onPressed: () {
+              setState(() {
+                counter++;
+              });
+            },
+            child: const Text('Button'),
+          ),
+          Text('$counter'),
+        ],
       ),
     );
   }
