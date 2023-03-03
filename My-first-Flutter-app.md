@@ -2,7 +2,7 @@
 
 > <details>
 > <summary>Dart</summary>
-> Dart is a "pure" object-oriented language in that all objects are instances of classes. But Dart does not require all code to be defined inside a class - you can define top-level variables, constants, and functions like you can in a procedural or functional language.<br><i>There's an interesting package, called <b><a href="https://pub.dev/packages/fpdart">fpdart</a></b>, that enables functional programming properties in Dart.</i><br>Dart is a garbage-collected language with C-like syntax.
+> Dart is a "pure" object-oriented language in that all objects are instances of classes. But Dart does not require all code to be defined inside a class - you can define top-level variables, constants, and functions like you can in a procedural or functional language.<br><i>There's an interesting package, called <b><a href="https://pub.dev/packages/fpdart">fpdart</a></b>, that enables functional programming properties in Dart.</i><br><br>Dart is a garbage-collected language with C-like syntax.
 > </details>
 
 Da sowohl Flutter als auch Dart von Google betreut und gesponsert wird, sind beide weltweit benutzt und sehr gründlich dokumentiert. Der Basis Code ist ohne größere Anpassungen auf **Android**, **iOS**, **Web**, **Windows**, **macOS** und **Linux** mit nativ-naher Performanz lauffähig, weil Dart den Code zur nativen Maschinencode (Kotlin, Swift usw.) auf Mobile und Desktop, sowie zu JavaScript auf dem Web kompiliert.
