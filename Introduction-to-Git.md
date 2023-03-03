@@ -72,33 +72,20 @@ Daraufhin könnt ihr das repository dann klonen mit:
 
 ## Arbeiten mit Branches
 
-Git arbeitet mit dem Konzept von "branches". Branches kann man sich als isolierte
-Arbeitsumgebungen vorstellen, die bestimmte Versionen bestimmter Dateien beherbergen.
-Der "Haupt"-branch eines Projektes heißt üblicherweise *master*. Dort befindet
-sich in der Regel die neueste, stabile Version eines Projektes.
+Git arbeitet mit dem Konzept von "branches". Branches kann man sich als isolierte Arbeitsumgebungen vorstellen, die bestimmte Versionen bestimmter Dateien beherbergen. Der "Haupt"-branch eines Projektes heißt üblicherweise *master*. Dort befindet sich in der Regel die neueste, stabile Version eines Projektes.
 
-Wenn ihr mit Git arbeitet, empfiehlt es sich, Arbeiten **niemals** direkt im
-Master-branch durchzuführen. Stattdessen eröffnet ihr einen neuen Branch, der
-vom Master "abzweigt", und führt eure Änderungen dort durch. Spätestens, wenn
-ihr mit mehreren Leuten an einem Projekt arbeitet, ist das unabdingbar.
+Wenn ihr mit Git arbeitet, empfiehlt es sich, Arbeiten **niemals** direkt im Master-branch durchzuführen. Stattdessen eröffnet ihr einen neuen Branch, der vom Master "abzweigt", und führt eure Änderungen dort durch. Spätestens, wenn ihr mit mehreren Leuten an einem Projekt arbeitet, ist das unabdingbar.
 
-Andernfalls kann es auch schnell einmal passieren, dass ihr nur "eine kleine
-Änderung" einschiebt, und euer Projekt anschließend nicht mehr funtioniert.
+Andernfalls kann es auch schnell einmal passieren, dass ihr nur "eine kleine Änderung" einschiebt, und euer Projekt anschließend nicht mehr funtioniert.
 Also vermeidet das, bitte.
 
-Branches erstellt ihr im Projekt über die Gitlab Weboberfläche, nachdem ihr
-ein Issue zu einem konkreten Anliegen erstellt habt.
+Branches erstellt ihr im Projekt über die Gitlab Weboberfläche, nachdem ihr ein Issue zu einem konkreten Anliegen erstellt habt.
 
 > Ein Branch ist immer die Grundlage für eure Beiträge zum Projekt!
 > Arbeitet niemals im master-Branch!
 
-Innerhalb des Issues habt ihr dann einen Knopf, der euch anbietet, ein
-"Merge-Request" zu erstellen. Für dieses Merge-Request wird dann ein eigener
-Branch erstellt, auf dem ihr Änderungen beitragt, die **mit dem zugehörigen
-Issue zu tun haben!**.
-Sollte eine Änderung thematisch nicht zu eurem aktuellen Issue passen, dann
-erzeugt ein neues Issue/einen neuen Branch. Das macht die Rückverfolgung
-der Änderungen einfacher.
+Innerhalb des Issues habt ihr dann einen Knopf, der euch anbietet, ein "Merge-Request" zu erstellen. Für dieses Merge-Request wird dann ein eigener Branch erstellt, auf dem ihr Änderungen beitragt, die **mit dem zugehörigen Issue zu tun haben**.
+Sollte eine Änderung thematisch nicht zu eurem aktuellen Issue passen, dann erzeugt ein neues Issue/einen neuen Branch. Das macht die Rückverfolgung der Änderungen einfacher.
 
 | git | Github | GitLab |
 | :-: | :-: | :-: |
