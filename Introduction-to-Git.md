@@ -235,4 +235,4 @@ src="https://github.com/LathDevers/Uni-Praktikum-2023/raw/master/src/Screenshot 
 
 ---
 
-[*Home*](home) | [*Nächste Seite >>*](set-up-flutter-sdk)
+[🏠](home) | [*Nächste Seite >>*](set-up-flutter-sdk)
