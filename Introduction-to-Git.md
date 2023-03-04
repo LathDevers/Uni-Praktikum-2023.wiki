@@ -35,6 +35,10 @@ werden.
 > In jedem Fall ist es hilfreich, die Grundlagen einmal nachvollzogen zu haben,
 > da auch die grafischen Tools alle die selben Begriffe verwenden.
 
+<img
+src="https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
+/>
+
 ## Vor der ersten Verwendung
 
 Bevor es los geht, müsst ihr Git mitteilen, wie ihr heißt. Das ist wichtig, um
@@ -215,10 +219,6 @@ Wenn ihr der Meinung seid, dass ihr ein Issue vollständig bearbeitet habt und
 das Problem behoben wurde, öffnet ihr die Gitlab Weboberfläche und navigiert
 zu eurem Merge-Request. Dort drückt ihr auf den Knopf "Resolve VIP Status", und
 folgt dann den Anweisungen in Gitlab.
-
-<img
-src="https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot 2023-03-03 at 08.21.14.png"
-/>
 
 ---
 
