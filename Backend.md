@@ -77,7 +77,7 @@ class CupertinoSliverNavigationBar extends StatefulWidget { ...
 
 # [**Null safety**](https://dart.dev/null-safety/understanding-null-safety)
 
-[**Null safety in Dart**](https://youtu.be/iYhOU9AuaFs)
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Null safety in Dart**](https://youtu.be/iYhOU9AuaFs)
 
 Types in Dart are *non-nullable* by default. This means, that by default you are bound to give value to a variable when defining it, it cannot contain `null` unless you say it can.
 
@@ -155,11 +155,11 @@ For more information about *sound null safety in Flutter* you can either read th
 
 # Asynchronous Programming
 
-[**Isolates and Event Loops**](https://youtu.be/vl_AaCgudcY)\
-[**Futures**](https://youtu.be/OTS-ap9_aXc)\
-[**Streams**](https://youtu.be/nQBpOIHE4eE)\
-[**Async/Await**](https://youtu.be/SmTCmDMi4BY)\
-[**Generators**](https://youtu.be/TF-TBsgIErY)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Isolates and Event Loops**](https://youtu.be/vl_AaCgudcY)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Futures**](https://youtu.be/OTS-ap9_aXc)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Streams**](https://youtu.be/nQBpOIHE4eE)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Async/Await**](https://youtu.be/SmTCmDMi4BY)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Generators**](https://youtu.be/TF-TBsgIErY)\
 
 ---
 
