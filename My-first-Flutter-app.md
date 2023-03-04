@@ -9,7 +9,7 @@ Da sowohl Flutter als auch Dart von Google betreut und gesponsert wird, sind bei
 
 Flutter kann Cross-Platform funktionieren, weil es ein leeres Canvas vom jeweiligen OS zur Verfügung gestellt bekommt und es zeichnet die Grafikelemente ([**Widgets**][002]) darauf, so hat Flutter die vollste Kontrolle über jeden einzelnen Pixel.
 
-[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Was sind Widgets**][014]
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Life of a Widget**][014]
 
 |<b>Widget Tree</b>|<b>Row widget</b>|<b>Column widget</b>|
 | :---: | :---: | :---: |
