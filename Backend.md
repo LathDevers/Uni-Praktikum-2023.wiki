@@ -159,7 +159,7 @@ For more information about *sound null safety in Flutter* you can either read th
 [<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Futures**](https://youtu.be/OTS-ap9_aXc)\
 [<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Streams**](https://youtu.be/nQBpOIHE4eE)\
 [<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Async/Await**](https://youtu.be/SmTCmDMi4BY)\
-[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Generators**](https://youtu.be/TF-TBsgIErY)\
+[<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20" /> **Generators**](https://youtu.be/TF-TBsgIErY)
 
 ---
 
