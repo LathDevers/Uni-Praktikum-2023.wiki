@@ -77,6 +77,8 @@ class CupertinoSliverNavigationBar extends StatefulWidget { ...
 
 # [**Null safety**](https://dart.dev/null-safety/understanding-null-safety)
 
+[**Null safety in Dart**](https://youtu.be/iYhOU9AuaFs)
+
 Types in Dart are *non-nullable* by default. This means, that by default you are bound to give value to a variable when defining it, it cannot contain `null` unless you say it can.
 
 ```dart
@@ -150,6 +152,14 @@ if (aNonNullableInt != null)
 ```
 
 For more information about *sound null safety in Flutter* you can either read the [**Dart pages**][215] or the [**Flutter pages**][216].
+
+# Asynchronous Programming
+
+[**Isolates and Event Loops**](https://youtu.be/vl_AaCgudcY)\
+[**Futures**](https://youtu.be/OTS-ap9_aXc)\
+[**Streams**](https://youtu.be/nQBpOIHE4eE)\
+[**Async/Await**](https://youtu.be/SmTCmDMi4BY)\
+[**Generators**](https://youtu.be/TF-TBsgIErY)\
 
 ---
 
