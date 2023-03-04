@@ -3,14 +3,8 @@
 ```dart
 📦 bivital_flutterapp
 ┣ 📂 android
-┃ ┗ 📂 app
-┃   ┣ 📂 src
-┃   ┃ ┗ 📂 main
-┃   ┃   ┗ 📜 AndroidManifest.xml
-┃   ┗ 📜 build.gradle
 ┣ 📂 assets
 ┃ ┗ 📂 modules // upload module cover images here
-┣ 📂 ios
 ┣ 📂 lib
 ┃ ┣ 📂 l10n // language files
 ┃ ┣ 📂 modules
@@ -26,7 +20,6 @@
 ┃ ┃ ┣ 📜 adaptive-widgets.dart // General platform adaptive widgets
 ┃ ┃ ┗ 📜 line_chart_widget.dart // A useful widget for general purpose plotting
 ┃ ┗ 📜 main.dart
-┣ 📂 web
 ┗ 📜 pubspec.yaml
 ```
 
