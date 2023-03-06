@@ -1,9 +1,9 @@
 # Checklist
 
-- [ ] Sich ein wenig mit Git auseinandersetzen. [🔗](#git)
-- [ ] Git herunterladen und installieren. [🔗](#installation)
-- [ ] `user.name` und `user.email` aktualisieren. [🔗](#vor-der-ersten-verwendung)
-- [ ] Das Gitlab Projekt-Repository klonen. [🔗](#das-repository-klonen)
+- [X] Sich ein wenig mit Git auseinandersetzen. [🔗](#git)
+- [X] Git herunterladen und installieren. [🔗](#installation)
+- [X] `user.name` und `user.email` aktualisieren. [🔗](#vor-der-ersten-verwendung)
+- [X] Das Gitlab Projekt-Repository klonen. [🔗](#das-repository-klonen)
 
 ---
 
