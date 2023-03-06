@@ -1,18 +1,3 @@
-# Checklist
-
-- [X] Sich ein wenig mit Git auseinandersetzen. [🔗](#git)
-- [X] Git herunterladen und installieren. [🔗](#installation)
-- [X] `user.name` und `user.email` aktualisieren. [🔗](#vor-der-ersten-verwendung)
-- [X] Das Gitlab Projekt-Repository klonen. [🔗](#das-repository-klonen)
-
----
-
-# [Git](https://git-scm.com/)
-
-- free und open source
-- ein Versionsverwaltungsprogramm
-- beliebt und weit verbreitet
-
 [**Git**](https://git-scm.com/) ist ein Versionsverwaltungsprogramm, das unter Softwareentwicklern sehr beliebt und weit verbreitet ist.
 In seiner Grundfunktion tut Git nichts weiter, als Dateien, die ihr im "gebt",
 zu verwalten, und die Änderungen zwischen verschiedenen Versionen zu registrieren.
