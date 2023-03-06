@@ -7,6 +7,12 @@
 
 ---
 
+# [Git](https://git-scm.com/)
+
+- free und open source
+- ein Versionsverwaltungsprogramm
+- beliebt und weit verbreitet
+
 [**Git**](https://git-scm.com/) ist ein Versionsverwaltungsprogramm, das unter Softwareentwicklern sehr beliebt und weit verbreitet ist.
 In seiner Grundfunktion tut Git nichts weiter, als Dateien, die ihr im "gebt",
 zu verwalten, und die Änderungen zwischen verschiedenen Versionen zu registrieren.
