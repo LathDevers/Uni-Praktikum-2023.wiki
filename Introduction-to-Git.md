@@ -1,3 +1,12 @@
+# Checklist
+
+- [ ] Sich ein wenig mit Git auseinandersetzen. [🔗](#git)
+- [ ] Git herunterladen und installieren. [🔗](#installation)
+- [ ] `user.name` und `user.email` aktualisieren. [🔗](#vor-der-ersten-verwendung)
+- [ ] Das Gitlab Projekt-Repository klonen. [🔗](#das-repository-klonen)
+
+---
+
 [**Git**](https://git-scm.com/) ist ein Versionsverwaltungsprogramm, das unter Softwareentwicklern sehr beliebt und weit verbreitet ist.
 In seiner Grundfunktion tut Git nichts weiter, als Dateien, die ihr im "gebt",
 zu verwalten, und die Änderungen zwischen verschiedenen Versionen zu registrieren.
