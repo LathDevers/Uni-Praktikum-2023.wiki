@@ -23,13 +23,21 @@
 ┗ 📜 pubspec.yaml
 ```
 
-# Galery picture
+# Galeriebild
 
-ideally 3:2 and rather dark
+Idealerweise 3:2 und eher dunkel.
 
 [<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" width="12" /> **Figma**](http://figma.com/)
 
-# Internalization
+# Lokalisierung
+
+Bearbeite die `lib/l10n/app_en.arb` und `lib/l10n/app_de.arb` Dateien.
+
+```dart
+import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+
+AppLocalizations.of(context)!.word;
+```
 
 # Ein neues Package zum Projekt hinzufügen
 
@@ -61,4 +69,4 @@ Ein vollständiges Beispiel ist im [**css_colors example**](https://docs.flutter
 
 ---
 
-[*<< Vorherige Seite*](my-first-flutter-app) | [*Nächste Seite >>*](backend)
+[*<< Vorherige Seite*](project-management) | [*Nächste Seite >>*](backend)
