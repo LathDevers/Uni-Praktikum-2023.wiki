@@ -29,15 +29,15 @@ git clone https://github.com/flutter/flutter.git -b stable
 
 In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eigene Umgebungsvariablen ändern**.
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qkpu.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-qkpu.png)
 
 Überprüfe unter **Benutzervariablen**, ob ein Eintrag namens **Path** existiert.
   - Wenn der Eintrag existiert: füge den vollen Pfad zu `flutter\bin` mit dem `;` Trennzeichen nach existierenden Werten hinzu.
   - Wenn der Eintrag nicht existiert: erstelle eine neue Variable namens `Path` mit dem vollen Pfad zu `flutter\bin`.
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qmuh.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-qmuh.png)
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qmmv.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-qmmv.png)
 
 > ❗️ Alle vorhandenen Konsolenfenster müssen geschlossen und wieder geöffnet werden, damit diese Änderungen wirksam werden.
 >
@@ -46,7 +46,7 @@ In **Systemsteuerung** > **Benutzerkonten** > **Benutzerkonten** tippe auf **Eig
 # Android Studio installieren
 
 <img
-src="https://github.com/LathDevers/flutter-training/raw/master/src/android-studio.png"
+src="https://github.com/LathDevers/flutter-training/blob/master/src/android-studio.png"
 alt="Android Studio Electric Eel"
 width="60%"
 />
@@ -60,10 +60,14 @@ Installiere [**Android Studio**][105] ⬇️.
 Später im Wizard kannst du gerne mehr als der vorgeschlagene 2GB RAM wählen.
 
 > Anstatt Android Studio kann auch VS Code verwendet werden. Siehe [**Anleitung**][106].
+>
+> Ein paar gute Tipps für Flutter Entwicklung mit VS Code findet ihr [**hier**](einrichtung-weiteres#vs-code-tipps).
 
 **Nach der Installation:** Im **Welcome Fenster** wähle *Plugins* auf der linken Seite und lade das **Flutter** und das **Dart** Plugin herunter.
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot%202023-03-02%20at%2019.01.13.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/Screenshot%202023-03-02%20at%2019.01.13.png)
+
+[**Hier**](einrichtung-weiteres#android-studio-auf-windows-löschen) findet ihr Informationen darüber, wie ihr Android Studio ordnungsgemäß deinstallieren könnt.
 
 ## `flutter doctor` ausführen
 
@@ -75,7 +79,7 @@ flutter doctor
 
 > 🔍 Dieser Befehl überprüft deine Environment und gibt einen Bericht über den Zustand der Flutter Installation wieder. Checke die Ausgaben aufmerksam Schritt für Schritt. Am Ende solltest du bei allen Punkten Haken haben. Warnings können bleiben (**Chrome** und **Visual Studio Errors** können **unbeachtet** gelassen werden). Meistens hilft es, die error message einfach zu googeln.
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/SCR-20230302-qqfu.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-qqfu.png)
 
 | Errormessage | Lösung |
 | - | - |
@@ -104,18 +108,29 @@ Im Welcome Screen von Android Studio auf **Open** drücken und den Ordner: `/con
 ## Android Studio Personalisierung
 
 In den **Einstellungen**:
-```dart
+```
+Appearance & Behavior
+└───System Settings
+    └───Autosave
+            ☑ Save files if the IDE is idle
 Editor
-┣ General
-┃ ┗ Code Folding
-┃   ┗ General : // setze einen Haken bei *Documentation comments* und *Method bodies*
-┣ Font : // *Enable font ligatures*
-┣ Code Style
-┃ ┗ Dart
-┃   ┗ Line length: 200
+├───General
+│   └───Code Folding
+│       └───General
+│               ☑  Documentation comments
+│               ☑  Method bodies
+├───Font
+│       ☑ Enable font ligatures
+└───Code Style
+    └───Dart
+            Line length: 200
 Languages & Frameworks
-┗ Flutter
-  ┗ Editor : // setze einen Haken bei *Format code on save* und *Organize imports on save*
+└───Flutter
+    ├───App Execution
+    │       ☑ Perform hot reload on save
+    └───Editor
+            ☑ Format code on save
+            ☑ Organize imports on save
 ```
 
 ## Android Gerät vorbereiten
@@ -127,6 +142,8 @@ Languages & Frameworks
 2. Den [**Google USB Driver**][108] installieren in Android Studio.
 3. Das Handy mit einem USB-Kabel am Computer anschließen. Wenn Sie auf Ihrem Gerät dazu aufgefordert werden, autorisieren Sie den Computer für den Zugriff auf das Gerät.
 4. Führe nun `flutter devices` aus, um zu überprüfen, ob Flutter das angeschlossene Android-Gerät richtig erkannt hat.
+
+Informationen über die Bereitstellung auf einem iPhone ist [**hier**](einrichtung-weiteres#deploy-to-ios-devices-link) zu finden. Aber denkt daran, dass ihr dafür einen Mac benötigt.
 
 ### Virtuelles Gerät (Emulator)
 
@@ -141,7 +158,7 @@ Languages & Frameworks
 
 An dieser Stelle sollte der Projekt Ordner in Android Studio geöffnet werden können, und es soll ähnlich wie hier aussehen:
 
-![](https://github.com/LathDevers/flutter-training/raw/master/src/Screenshot%202023-03-02%20at%2017.49.15.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/Screenshot%202023-03-02%20at%2017.49.15.png)
 
 ---
 
