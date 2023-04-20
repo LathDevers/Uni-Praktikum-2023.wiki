@@ -1,40 +1,47 @@
-### [**Inhalt**](home)
+## [**Inhalt**](home)
 
 ---
 
-### [**Git**](introduction-to-git)
+## [**Git**](introduction-to-git)
 
-- Git Theorie
-- Git herunterladen und installieren
-- `user.name` und `user.email` aktualisieren
-- Das `Biomechatronik Praktikum` Gitlab Repository klonen
+- [Git Theorie](introduction-to-git#git)
+- [Git herunterladen und installieren](introduction-to-git#installation)
+- [`user.name` und `user.email` aktualisieren](introduction-to-git#vor-der-ersten-verwendung)
+- [Das `Biomechatronik Praktikum` Gitlab Repository klonen](introduction-to-git#das-repository-klonen)
 
-### [**Setup Flutter**](set-up-flutter-sdk)
+##### [**Managing SSH keys for Github and Gitlab**](managing-ssh-keys-for-github-and-gitlab)
 
-- Flutter SDK herunterladen
-- Flutter zur Umgebungsvariable `PATH` hinzufügen
-- Android Studio und Plugins installieren
-- `flutter doctor` Fehlermeldungen beheben
-- USB-debugging vorbereiten
+## [**Setup Flutter**](set-up-flutter-sdk)
 
-### [**Intro to Flutter**](my-first-flutter-app)
+- [Flutter SDK herunterladen](set-up-flutter-sdk#flutter-sdk-herunterladen)
+- [Flutter zur Umgebungsvariable `PATH` hinzufügen](set-up-flutter-sdk#den-pfad-aktualisieren)
+- [Android Studio und Plugins installieren](set-up-flutter-sdk#android-studio-installieren)
+- [`flutter doctor` Fehlermeldungen beheben](set-up-flutter-sdk#flutter-doctor-ausführen)
+- [USB-debugging vorbereiten](set-up-flutter-sdk#android-gerät-vorbereiten)
+
+##### [Android Studio löschen](einrichtung-weiteres#android-studio-auf-windows-löschen)
+##### [VSCode Tipps](einrichtung-weiteres#vs-code-tipps)
+##### [Deploy to iPhone](einrichtung-weiteres#deploy-to-ios-devices-link)
+
+## [**Intro to Flutter**](my-first-flutter-app)
 
 - Was ist **Flutter** und **Dart**?
 - DartPad Tutorial: *create simple Widgets*
 - Neues Modul entwerfen
 
-### [**Project management**](project-management)
+## [**Project requirements**](project-management)
 
-### [**Weiteres**](miscellaneous)
+## [**Weiteres**](miscellaneous)
 
 - Aufbau des Projektes
-- Gallerie Bild
+- Galeriebild
 - Spracheneinstellungen
 - Neues Package hinzufügen
 
-### [**Backend**](backend)
+## [**Backend**](backend)
 
 - Datentypen, Datenstrukturen
 - Klassen
-- Commenting
+- Kommentierung
 - Sound null-safety
+- Asynchrone Programmierung
