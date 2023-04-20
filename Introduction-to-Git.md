@@ -1,5 +1,5 @@
 [**Git**](https://git-scm.com/) ist ein kostenloses und open-source Versionsverwaltungsprogramm, das unter Softwareentwicklern sehr beliebt und weit verbreitet ist.\
-In seiner Grundfunktion tut **Git** nichts weiter, als Dateien, die ihr im "gebt",
+In seiner Grundfunktion tut [**Git**](https://git-scm.com/) nichts weiter, als Dateien, die ihr im "gebt",
 zu verwalten, und die Änderungen zwischen verschiedenen Versionen zu registrieren.
 
 Vorteile sind u. a.:
@@ -10,13 +10,13 @@ Vorteile sind u. a.:
 
 Und noch viele mehr.
 
-> <img align="left" src="https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app/raw/main/docs/wiki-src/SCR-20230302-pzrj.jpeg" width="10%"/> Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose E-book [**Pro Git**](https://git-scm.com/book/en/v2) von Scott Chacon!
+> <img align="left" src="https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-pzrj.jpeg" width="10%"/> Eine sehr ausführliche Einführung in die Arbeit mit Git bietet das kostenlose E-book [**Pro Git**](https://git-scm.com/book/en/v2) von Scott Chacon!
 > <br clear="left"/>
 >
 > Es gibt darüber hinaus auch viele [**Cheat Sheets**](https://education.github.com/git-cheat-sheet-education.pdf).
 
 <img
-src="https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app/raw/main/docs/wiki-src/20220802_165310.jpg"
+src="https://github.com/LathDevers/flutter-training/blob/master/src/20220802_165310.jpg"
 min-width="100"
 width="50%"
 />
@@ -36,16 +36,16 @@ Für euch ist es nur wichtig zu wissen, dass euer lokales Projekt immer eine **v
 
 Für Informationen zur Installation sollte die [**git Webseite**](https://git-scm.com/) zu Rate gezogen werden.
 
-![](https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app/raw/main/docs/wiki-src/SCR-20230302-pkbk-2.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-pkbk-2.png)
 
-![](https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app/raw/main/docs/wiki-src/SCR-20230302-popq.png)
+![](https://github.com/LathDevers/flutter-training/blob/master/src/SCR-20230302-popq.png)
 
 > Es gibt natürlich eine Vielzahl an grafischen Tools und Helferlein, die sich gegenseitig mit Features für den Anwender übertrumpfen. Wenn ihr mit Git vertraut seid, könnt ihr gerne auch mit solchen Tools arbeiten.
 >
 > Android Studio verfügt allerdings über eine eingebaute UI für Git.
 
 <img
-src="https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app/raw/main/docs/wiki-src/Screenshot 2023-03-03 at 08.21.14.png"
+src="https://github.com/LathDevers/flutter-training/blob/master/src/Screenshot 2023-03-03 at 08.21.14.png"
 />
 
 ## Vor der ersten Verwendung
@@ -78,6 +78,10 @@ Daraufhin könnt ihr das repository dann klonen mit:
 > ```bash
 > git clone https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app.git
 > ```
+
+## Verwaltung mehrerer SSH-Schlüssel
+
+Wenn ihr an mehr als einen Git-Dienst pusht (z. B. GitHub und Gitlab oder mehrere Gitlab-Server), könnten [**Informationen über die Verwaltung mehrerer SSH-Schlüssel**](managing-ssh-keys-for-github-and-gitlab) für euch nützlich sein.
 
 ## Arbeiten mit Branches
 
