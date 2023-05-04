@@ -60,12 +60,12 @@ git config --global user.email "euer.name@uni-bielefeld.de"
 ## Das Repository klonen
 
 Um mit an dem Projekt zu arbeiten, müsst ihr zunächst das repository klonen. 
-Dazu findet ihr auf der [**Startseite des Projekts**](https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app) den blauen Button "Clone" und könnt das repository mit SSH oder HTTPS klonen.
+Dazu findet ihr auf der **Startseite des Projekts** den blauen Button "Clone" und könnt das repository mit SSH oder HTTPS klonen.
 
 > Falls ihr SSH nicht kennt, könnt ihr mit dem folgenden Befehl das Projekt mit HTTPS klonen.
 >
 > ```bash
-> git clone https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app.git
+> git clone https://▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒.git
 > ```
 
 Anschließend müsst ihr euer Git-Passwort und -Benutzernamen eingeben.
@@ -76,7 +76,7 @@ Anschließend müsst ihr euer Git-Passwort und -Benutzernamen eingeben.
 Daraufhin könnt ihr das repository dann klonen mit:
 >
 > ```bash
-> git clone https://gitlab.ub.uni-bielefeld.de/biomechatronik-praktikum-23/control-app.git
+> git clone https://▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒.git
 > ```
 
 ## Verwaltung mehrerer SSH-Schlüssel
