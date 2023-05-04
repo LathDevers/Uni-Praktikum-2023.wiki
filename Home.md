@@ -1,8 +1,11 @@
-|||
-|-|-|
-| 1 | [**Git**](introduction-to-git) |
-| 2 | [**Setup Flutter**](set-up-flutter-sdk) |
-| 3 | [**Intro to Flutter**](my-first-flutter-app) |
-| 4 | [**Project management**](project-management) |
-| 5 | [**Weiteres**](miscellaneous) |
-| 6 | [**Backend**](backend) |
+1. [**Git Intro**](introduction-to-git)
+   - [SSH-Schlüssel für GitHub und GitLab verwalten](managing-ssh-keys-for-github-and-gitlab)
+2. [**Flutter Einrichtung**](set-up-flutter-sdk)
+   - [Android Studio löschen](einrichtung-weiteres#android-studio-auf-windows-löschen)
+   - [VSCode Tipps](einrichtung-weiteres#vs-code-tipps)
+   - [Bereitstellen auf dem iPhone](einrichtung-weiteres#deploy-to-ios-devices-link)
+3. [**Einführung in Flutter**](my-first-flutter-app)
+   - [Flutter Architekturansicht](flutter-architectural-overview)
+4. [**Backend**](backend)
+5. [**Weiteres**](miscellaneous)
+6. [**Projektmanagement**](project-management)
