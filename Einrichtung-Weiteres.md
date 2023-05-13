@@ -64,7 +64,7 @@
 > }
 > ```
 > <img
-> src="https://gitlab.ub.uni-bielefeld.de/bi-vital/bi-vital-flutter-app/-/raw/main/docs/media/vs-code-fileNesting.png"
+> src="https://github.com/LathDevers/flutter-training/blob/master/src/vs-code-fileNesting.png"
 > alt="File nesting"
 > width="40%"
 > />
@@ -121,7 +121,7 @@ For more: see [**this article**][201].
 >
 > For the installation, a provisioning profile is used. [**Free provisioning**](https://steemit.com/xcode/@ktsteemit/xcode-free-provisioning) includes building at the same time only on 3 devices, and expires in 1 week. (This means that an app installed on the device will become unavailable after 6 days, cannot be opened, and will need *re-provisioning*.)
 >
-> <img src="https://gitlab.ub.uni-bielefeld.de/bi-vital/bi-vital-flutter-app/-/raw/main/docs/media/ios-provisioning.png" width="500"/>
+> <img src="https://github.com/LathDevers/flutter-training/blob/master/src/ios-provisioning.png" width="500"/>
 >
 >*The paid developer program increases this time limit to 1 year. But only with a paid dev account can you publish an app to the AppStore. (In which case, the app obviously stays on the device indefinitely.)*
 
