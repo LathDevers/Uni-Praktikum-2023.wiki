@@ -14,7 +14,7 @@ For release:
 
 Flutter is a **layered** system.
 
-<img src="https://docs.flutter.dev/assets/images/docs/arch-overview/archdiagram.png" width="600" />
+<img src="https://github.com/LathDevers/flutter-training/blob/master/src/flutter-architectural.svg" width="600" />
 
 To the underlying OS, Flutter apps look just like native apps.
 
