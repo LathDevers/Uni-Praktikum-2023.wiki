@@ -119,3 +119,7 @@ This way:
 
 [**Flutter Docs**](https://docs.flutter.dev/resources/architectural-overview)\
 [<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="20"/> **How Flutter renders Widgets**](https://youtu.be/996ZgFRENMs)
+
+---
+
+[*<< Vorherige Seite*](my-first-flutter-app) | [*Nächste Seite >>*](backend)
