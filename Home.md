@@ -8,4 +8,3 @@
    - [Flutter Architekturansicht](flutter-architectural-overview)
 4. [**Backend**](backend)
 5. [**Weiteres**](miscellaneous)
-6. [**Projektmanagement**](project-management)
