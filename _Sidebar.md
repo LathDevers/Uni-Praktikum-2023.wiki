@@ -45,5 +45,3 @@
 - Galeriebild
 - Spracheneinstellungen
 - Neues Package hinzufügen
-
-## [**Projektmanagement**](project-management)
