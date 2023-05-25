@@ -163,6 +163,17 @@ Host gitlab.com
 
 > 🔎 [**How to edit files in a terminal with nano?**](https://askubuntu.com/questions/54221/how-to-edit-files-in-a-terminal-with-nano)
 
+# Finally
+
+From now on, to ensure that our commits and pushes from each repository on the system use the correct user, we will have to configure `user.email` and `user.name` in every repository freshly cloned or existing before.
+
+To do this use the following commands in each repository folder.
+
+```bash
+git config user.email "my_office_email@gmail.com"
+git config user.name "Rahul Pandey"
+```
+
 ---
 
 [*<< Vorherige Seite*](introduction-to-git) | [*Nächste Seite >>*](set-up-flutter-sdk)
